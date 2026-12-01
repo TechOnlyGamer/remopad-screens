@@ -11,7 +11,7 @@
         "modifier:screenshot",
         "modifier:spotlight"
       ],
-      "sha256": "36eac1075ec639861e3066ad7cd09b820d32407f6bdb889a9bbe331f3ecd3966",
+      "sha256": "252944270dcb4dff2ed59171ea2f574d9ed864eb0eba2c6cf3225588c360974b",
       "slug": "deutsche-tastatur-quer"
     },
     {
@@ -23,7 +23,7 @@
         "chord:screenshot",
         "chord:spotlight"
       ],
-      "sha256": "0e3d85c9a7950b1e1d2efbb5ed6d50f09b2e6a8fabfcabdb3666aa6e919293cc",
+      "sha256": "297420a4bdd286e2385b7e2d366f9d8bc7dce9c0eeacf3d80d223db300c30143",
       "slug": "mac-deck"
     },
     {
@@ -45,7 +45,7 @@
         "chord:screenshot",
         "chord:spotlight"
       ],
-      "sha256": "2be9110a4c3db9d09b8a16d737c6d3c0594e0db39045ca7b4987ff458ad39220",
+      "sha256": "3eb552991906d7cf39e4319844793737899caf70af0ca99d103b1c94cbdbbc32",
       "slug": "mac-deck-bilder"
     }
   ],
