@@ -1,14 +1,14 @@
 {
-  "commit" : "af97c33239833b6bc2ecc84dd40d4416b6e2de7b",
+  "commit" : "3c6487f0823c149d6b63f54edb7b84b4d936d206",
   "entries" : [
     {
-      "bytes" : 1252,
+      "bytes" : 1280,
       "minApp" : "1.2.0",
       "minReader" : 1,
       "order" : 1,
       "platform" : "phone",
       "requiresPro" : false,
-      "sha256" : "f248d8b150e80f4091ba49bc150b5ba4b397e9e21e8d7a291b0dc1f310518de6",
+      "sha256" : "160d2d28d9240bac872ec5009bdd7b57f0d1f78b2441f7ea2dca2f9cd90943af",
       "slug" : "folien-fernbedienung",
       "title" : {
         "de" : "Folien-Fernbedienung",
@@ -16,13 +16,13 @@
       }
     },
     {
-      "bytes" : 2250,
+      "bytes" : 2446,
       "minApp" : "1.2.0",
       "minReader" : 1,
       "order" : 2,
       "platform" : "phone",
       "requiresPro" : true,
-      "sha256" : "36f203242a3751821abb9cca0db8d745cc72c459b29db572a6d8220778d4bbfe",
+      "sha256" : "5e5910ce55daa2c00dbd02ed056e1fb3b1d321012fc87117e30d208f17da12cf",
       "slug" : "praesentation-medien",
       "title" : {
         "de" : "Präsentation und Medien",
@@ -30,13 +30,13 @@
       }
     },
     {
-      "bytes" : 4305,
+      "bytes" : 4361,
       "minApp" : "1.2.0",
       "minReader" : 1,
       "order" : 3,
       "platform" : "phone",
       "requiresPro" : true,
-      "sha256" : "91c1f8f71b8ae45746b2dfce8955e3a73f6e06b5695a7af38e0a7e4d51aebb41",
+      "sha256" : "e844190a5f947c83c452d5503e770a2d8bb3f8806fb60ef4ac77354e71780401",
       "slug" : "zahlenblock-ebenen",
       "title" : {
         "de" : "Zahlenblock mit Pfeilen",
@@ -58,13 +58,13 @@
       }
     },
     {
-      "bytes" : 13602,
+      "bytes" : 13714,
       "minApp" : "1.2.0",
       "minReader" : 1,
       "order" : 5,
       "platform" : "phone",
       "requiresPro" : true,
-      "sha256" : "36eac1075ec639861e3066ad7cd09b820d32407f6bdb889a9bbe331f3ecd3966",
+      "sha256" : "252944270dcb4dff2ed59171ea2f574d9ed864eb0eba2c6cf3225588c360974b",
       "slug" : "deutsche-tastatur-quer",
       "title" : {
         "de" : "Deutsche Tastatur (quer)",
@@ -86,13 +86,13 @@
       }
     },
     {
-      "bytes" : 4168,
+      "bytes" : 4420,
       "minApp" : "1.2.0",
       "minReader" : 1,
       "order" : 7,
       "platform" : "phone",
       "requiresPro" : true,
-      "sha256" : "08c4471138a700b0b1841c90da6a6662a7bce5afafa9eeda2523c9a4748de45e",
+      "sha256" : "48bfb194a8a652448c68f55b1ca3a4051a038a8a5e669f71d126cb5ce3d559cf",
       "slug" : "meetings-zoom-teams-meet",
       "title" : {
         "de" : "Meetings: Zoom, Teams, Meet",
@@ -100,13 +100,13 @@
       }
     },
     {
-      "bytes" : 9923,
+      "bytes" : 10880,
       "minApp" : "1.2.0",
       "minReader" : 1,
       "order" : 8,
       "platform" : "phone",
       "requiresPro" : true,
-      "sha256" : "0e3d85c9a7950b1e1d2efbb5ed6d50f09b2e6a8fabfcabdb3666aa6e919293cc",
+      "sha256" : "297420a4bdd286e2385b7e2d366f9d8bc7dce9c0eeacf3d80d223db300c30143",
       "slug" : "mac-deck",
       "title" : {
         "de" : "Mac-Deck",
@@ -114,13 +114,13 @@
       }
     },
     {
-      "bytes" : 70442,
+      "bytes" : 72834,
       "minApp" : "1.2.2",
       "minReader" : 3,
       "order" : 8,
       "platform" : "phone",
       "requiresPro" : true,
-      "sha256" : "2be9110a4c3db9d09b8a16d737c6d3c0594e0db39045ca7b4987ff458ad39220",
+      "sha256" : "3eb552991906d7cf39e4319844793737899caf70af0ca99d103b1c94cbdbbc32",
       "slug" : "mac-deck-bilder",
       "supersedes" : "mac-deck",
       "title" : {
