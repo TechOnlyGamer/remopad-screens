@@ -1,5 +1,5 @@
 {
-  "commit" : "0fef6d33efe8b492f7a12476027634f1efb1e9c5",
+  "commit" : "15a1386a781e4b1e69d5123749a7e489a3367fe6",
   "entries" : [
     {
       "bytes" : 1280,
@@ -135,7 +135,7 @@
       "order" : 9,
       "platform" : "phone",
       "requiresPro" : true,
-      "sha256" : "5638d8cf01662d8050970e10b6b05469037cfe7aa3b3b6451affbb8983ca8f0a",
+      "sha256" : "53eaaa51b5dc8aae0ce1b9b87946be903d68f999bacbacdb850dc552b23dcc91",
       "slug" : "couch-fernbedienung",
       "title" : {
         "de" : "Couch-Fernbedienung",
@@ -149,7 +149,7 @@
       "order" : 10,
       "platform" : "phone",
       "requiresPro" : true,
-      "sha256" : "9b0fb29109cc065b2568d66969570eeaf9c8cad6b1039fdcc72d3e593c94ca87",
+      "sha256" : "7c05521e3d292848c160e16440a3d5661b5ccbf3725a6c5cb3fb08a1c47549a2",
       "slug" : "schnitt-und-audio",
       "title" : {
         "de" : "Schnitt & Audio",
