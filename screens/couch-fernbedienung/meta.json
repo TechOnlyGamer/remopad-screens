@@ -1,0 +1,11 @@
+{
+  "license" : "CC0",
+  "minApp" : "1.2.0",
+  "order" : 9,
+  "schema" : 1,
+  "slug" : "couch-fernbedienung",
+  "title" : {
+    "de" : "Couch-Fernbedienung",
+    "en" : "Couch Remote"
+  }
+}

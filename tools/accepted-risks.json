@@ -47,6 +47,14 @@
       ],
       "sha256": "3eb552991906d7cf39e4319844793737899caf70af0ca99d103b1c94cbdbbc32",
       "slug": "mac-deck-bilder"
+    },
+    {
+      "labels": [
+        "chord:screenshot",
+        "chord:spotlight"
+      ],
+      "sha256": "d382245031855604029599ceba964d79122cfd90446fb0d14a81d0da3c9b48ad",
+      "slug": "watch-schnellzugriff-4x4"
     }
   ],
   "schema": 1
