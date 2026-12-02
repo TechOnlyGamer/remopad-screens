@@ -1,5 +1,5 @@
 {
-  "commit" : "a1db238d08aed433a9b355619147ae8110ce2444",
+  "commit" : "0fef6d33efe8b492f7a12476027634f1efb1e9c5",
   "entries" : [
     {
       "bytes" : 1280,
@@ -163,7 +163,7 @@
       "order" : 11,
       "platform" : "watch",
       "requiresPro" : true,
-      "sha256" : "d382245031855604029599ceba964d79122cfd90446fb0d14a81d0da3c9b48ad",
+      "sha256" : "965c0cf83e04bf9549bfef0ae8dfba5fef41600c3a8b7c6e60e5f7d1256c80eb",
       "slug" : "watch-schnellzugriff-4x4",
       "title" : {
         "de" : "Watch 4×4 Schnellzugriff",
