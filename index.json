@@ -1,5 +1,5 @@
 {
-  "commit" : "3c6487f0823c149d6b63f54edb7b84b4d936d206",
+  "commit" : "a1db238d08aed433a9b355619147ae8110ce2444",
   "entries" : [
     {
       "bytes" : 1280,
@@ -126,6 +126,48 @@
       "title" : {
         "de" : "Mac-Deck mit Bildern",
         "en" : "Mac Deck with pictures"
+      }
+    },
+    {
+      "bytes" : 2415,
+      "minApp" : "1.2.0",
+      "minReader" : 1,
+      "order" : 9,
+      "platform" : "phone",
+      "requiresPro" : true,
+      "sha256" : "5638d8cf01662d8050970e10b6b05469037cfe7aa3b3b6451affbb8983ca8f0a",
+      "slug" : "couch-fernbedienung",
+      "title" : {
+        "de" : "Couch-Fernbedienung",
+        "en" : "Couch Remote"
+      }
+    },
+    {
+      "bytes" : 4908,
+      "minApp" : "1.2.0",
+      "minReader" : 1,
+      "order" : 10,
+      "platform" : "phone",
+      "requiresPro" : true,
+      "sha256" : "9b0fb29109cc065b2568d66969570eeaf9c8cad6b1039fdcc72d3e593c94ca87",
+      "slug" : "schnitt-und-audio",
+      "title" : {
+        "de" : "Schnitt & Audio",
+        "en" : "Video & Audio Edit"
+      }
+    },
+    {
+      "bytes" : 3171,
+      "minApp" : "1.3.0",
+      "minReader" : 4,
+      "order" : 11,
+      "platform" : "watch",
+      "requiresPro" : true,
+      "sha256" : "d382245031855604029599ceba964d79122cfd90446fb0d14a81d0da3c9b48ad",
+      "slug" : "watch-schnellzugriff-4x4",
+      "title" : {
+        "de" : "Watch 4×4 Schnellzugriff",
+        "en" : "Watch 4×4 Quick Deck"
       }
     }
   ],
